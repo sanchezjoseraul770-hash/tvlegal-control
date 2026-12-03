@@ -51,7 +51,7 @@
 {
 "id": "cliente010",
 "nombre": "Cliente 10",
-"activo": true
+"activo": false
 },
 {
 "id": "cliente011",
